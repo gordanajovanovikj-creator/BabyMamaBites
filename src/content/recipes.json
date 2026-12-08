@@ -3780,6 +3780,48 @@
         "Crunchy peanut butter is for grown-ups. Babies and toddlers need smooth peanut butter, spread thin.",
         "Choose a peanut butter made with just peanuts, or with little added sugar and salt."
       ]
+    },
+    {
+      "id": "lentil-chicken-carrot-stew",
+      "title": "One-pot lentil, chicken and carrot stew",
+      "summary": "A hearty, filling stew that simmers in one pot in about 40 minutes. Scoop out baby's portion before adding extra salt or spices.",
+      "icon": "frying.pan.fill",
+      "emoji": "🍲",
+      "tone": "accent",
+      "activeMinutes": 15,
+      "totalMinutes": 40,
+      "servings": 6,
+      "categories": ["one-pot", "family-friendly", "dinner", "high-protein-dinner", "nourished"],
+      "fromMonths": 6,
+      "tags": ["batch-cook", "freezer-friendly"],
+      "energy": "medium",
+      "allergens": [],
+      "diets": ["gluten-free", "halal"],
+      "ingredients": [
+        "1 tbsp olive oil",
+        "1 small yellow onion, finely diced",
+        "3 medium carrots, peeled and diced (or finely chopped for baby)",
+        "2 celery stalks, finely diced",
+        "2 cloves garlic, minced",
+        "1 lb boneless, skinless chicken thighs or breasts, left whole to shred after cooking",
+        "3/4 cup dried brown or green lentils, rinsed and picked over (or red lentils for a softer, thicker stew)",
+        "4 cups low-sodium chicken or vegetable broth",
+        "1 tsp dried thyme or Italian seasoning",
+        "1/2 tsp salt (adjust to taste at the end; leave out or keep very low if sharing with baby)",
+        "1/4 tsp black pepper",
+        "Optional finish: a handful of fresh spinach or chopped parsley, plus a squeeze of lemon juice"
+      ],
+      "steps": [
+        "Heat the olive oil in a large pot over medium heat. Add the onion, carrots and celery and cook for 5 to 6 minutes until softened. Stir in the garlic and thyme for 30 seconds, until fragrant.",
+        "Add the lentils, whole chicken, broth, pepper and salt (if using). Bring to a gentle boil, then lower the heat, cover and simmer for 25 to 30 minutes, until the lentils and carrots are tender and the chicken reaches 165°F inside.",
+        "Move the chicken to a cutting board, shred it with two forks and return it to the pot. Stir in the spinach or herbs, if using, and let sit for 2 to 3 minutes until wilted. Add extra salt or a squeeze of lemon to the grown-ups' bowls."
+      ],
+      "tips": [
+        "For baby: set aside a small portion before adding extra salt or strong seasonings. For younger babies, mash the lentils, carrots and finely shredded chicken with a fork, then cool to a safe temperature before serving.",
+        "Choking hazards: cook the carrots until very soft, and shred the chicken finely for babies.",
+        "Red lentils break down into a softer, thicker stew that's easy to mash for baby.",
+        "Cool, then refrigerate for 3 to 4 days, or freeze in portions and use within 2 to 3 months for best quality."
+      ]
     }
   ]
 }

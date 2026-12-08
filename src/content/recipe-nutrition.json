@@ -1657,6 +1657,15 @@
       "fatG": 1.1,
       "sodiumMg": 0,
       "ironMg": 0.1
+    },
+    "lentil-chicken-carrot-stew": {
+      "kcal": 244,
+      "proteinG": 24.7,
+      "carbsG": 22.3,
+      "fiberG": 4.1,
+      "fatG": 6.7,
+      "sodiumMg": 352,
+      "ironMg": 3.0
     }
   }
 }

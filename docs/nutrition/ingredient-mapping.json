@@ -9037,5 +9037,111 @@
     "note": "unsalted smooth peanut butter, midpoint 3/4 tsp (32 g/2 tbsp)"
    }
   ]
+ },
+ "lentil-chicken-carrot-stew": {
+  "title": "One-pot lentil, chicken and carrot stew",
+  "servings": 6,
+  "perServing": {
+   "kcal": 244,
+   "proteinG": 24.7,
+   "carbsG": 22.3,
+   "fiberG": 4.1,
+   "fatG": 6.7,
+   "sodiumMg": 352,
+   "ironMg": 3.0
+  },
+  "ingredients": [
+   {
+    "line": "1 tbsp olive oil",
+    "usda": "Oil, olive, salad or cooking",
+    "fdcId": 171413,
+    "grams": 13.5,
+    "note": "olive oil, 1 tbsp"
+   },
+   {
+    "line": "1 small yellow onion, finely diced",
+    "usda": "Onions, raw",
+    "fdcId": 170000,
+    "grams": 70.0,
+    "note": "1 small onion"
+   },
+   {
+    "line": "3 medium carrots, peeled and diced (or finely chopped for baby)",
+    "usda": "Carrots, raw",
+    "fdcId": 170393,
+    "grams": 183.0,
+    "note": "3 medium carrots x 61 g"
+   },
+   {
+    "line": "2 celery stalks, finely diced",
+    "usda": "Celery, raw",
+    "fdcId": 169988,
+    "grams": 80.0,
+    "note": "2 medium celery stalks x 40 g"
+   },
+   {
+    "line": "2 cloves garlic, minced",
+    "usda": "Garlic, raw",
+    "fdcId": 169230,
+    "grams": 6.0,
+    "note": "2 cloves garlic x 3 g"
+   },
+   {
+    "line": "1 lb boneless, skinless chicken thighs or breasts, left whole to shred after cooking",
+    "usda": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+    "fdcId": 173627,
+    "grams": 453.6,
+    "note": "A used: raw thigh meat, 1 lb"
+   },
+   {
+    "line": "3/4 cup dried brown or green lentils, rinsed and picked over (or red lentils for a softer, thicker stew)",
+    "usda": "Lentils, raw",
+    "fdcId": 172420,
+    "grams": 144.0,
+    "note": "lentils raw, 3/4 cup (192 g/cup)"
+   },
+   {
+    "line": "4 cups low-sodium chicken or vegetable broth",
+    "usda": "Soup, chicken broth, low sodium, canned",
+    "fdcId": 171609,
+    "grams": 960.0,
+    "note": "low-sodium chicken broth (A), 4 cups x 240 g"
+   },
+   {
+    "line": "1 tsp dried thyme or Italian seasoning",
+    "usda": "Spices, thyme, dried",
+    "fdcId": 170938,
+    "grams": 1.0,
+    "note": "A used: dried thyme leaves, 1 tsp"
+   },
+   {
+    "line": "1/2 tsp salt (adjust to taste at the end; leave out or keep very low if sharing with baby)",
+    "usda": "Salt, table",
+    "fdcId": 173468,
+    "grams": 3.0,
+    "note": "table salt, 1/2 tsp (6 g/tsp)"
+   },
+   {
+    "line": "1/4 tsp black pepper",
+    "usda": "Spices, pepper, black",
+    "fdcId": 170931,
+    "grams": 0.6,
+    "note": "ground black pepper, 1/4 tsp"
+   },
+   {
+    "line": "Optional finish: a handful of fresh spinach or chopped parsley, plus a squeeze of lemon juice",
+    "usda": "Spinach, raw",
+    "fdcId": 168462,
+    "grams": 30.0,
+    "note": "A used: handful spinach ~30 g; lemon squeeze counted below"
+   },
+   {
+    "line": "Optional finish: a handful of fresh spinach or chopped parsley, plus a squeeze of lemon juice",
+    "usda": "Lemon juice, raw",
+    "fdcId": 167747,
+    "grams": 5.9,
+    "note": "squeeze of lemon juice, 1 wedge"
+   }
+  ]
  }
 }

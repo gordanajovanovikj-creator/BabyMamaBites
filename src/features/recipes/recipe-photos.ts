@@ -21,6 +21,7 @@ const photos: Record<string, ImageSource> = {
   'baby-peanut-oatmeal': require('@/assets/images/recipes/baby-peanut-oatmeal.jpg'),
   'baby-pb-apple-puree': require('@/assets/images/recipes/baby-pb-apple-puree.jpg'),
   'pb-fruit-toast': require('@/assets/images/recipes/pb-fruit-toast.jpg'),
+  'lentil-chicken-carrot-stew': require('@/assets/images/recipes/lentil-chicken-carrot-stew.jpg'),
   'baby-banana-oat-pancakes': require('@/assets/images/recipes/baby-banana-oat-pancakes.jpg'),
   'toddler-turkey-meatballs': require('@/assets/images/recipes/toddler-turkey-meatballs.jpg'),
   'toddler-overnight-oats': require('@/assets/images/recipes/toddler-overnight-oats.jpg'),
