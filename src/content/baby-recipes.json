@@ -2657,6 +2657,44 @@
         "Cheese can be salty; choose lower-sodium options like mozzarella or Swiss when you can.",
         "Freeze extras and reheat in the oven."
       ]
+    },
+    {
+      "id": "baby-pb-apple-puree",
+      "title": "Peanut butter apple puree",
+      "summary": "Smooth apple puree with thinned peanut butter stirred in, an easy, safe way to offer peanut.",
+      "icon": "drop.fill",
+      "emoji": "🍎",
+      "tone": "sky",
+      "activeMinutes": 5,
+      "totalMinutes": 15,
+      "servings": 2,
+      "categories": ["baby-6m"],
+      "fromMonths": 6,
+      "familyMeal": {
+        "recipeId": "pb-fruit-toast",
+        "note": "Same flavors: make your peanut butter and fruit toast, and stir a little thinned peanut butter into baby's apple puree."
+      },
+      "tags": [],
+      "energy": "low",
+      "allergens": ["peanut"],
+      "diets": ["vegetarian", "vegan", "pescatarian", "halal", "kosher", "gluten-free"],
+      "ingredients": [
+        "1/2 medium apple, peeled, cored and finely chopped",
+        "1 to 2 tbsp water, breast milk or infant formula, as needed for blending",
+        "1/2 to 1 tsp smooth, unsweetened peanut butter (start small when introducing peanut)"
+      ],
+      "steps": [
+        "Steam or simmer the chopped apple in a little water for 8 to 10 minutes, until very tender. Drain off the extra water.",
+        "Blend or mash the apple until smooth, adding warm water, breast milk or formula a teaspoon at a time until it falls easily off a spoon.",
+        "Stir in the peanut butter until completely blended, with no lumps. Cool until warm or room temperature before serving."
+      ],
+      "tips": [
+        "Older babies, peanut butter bread fingers: once your baby eats finger foods, lightly toast a slice of soft bread so it's sturdy but not hard or sharp. Spread a thin layer of smooth peanut butter (thin it first with warm water or applesauce if it's thick), then cut finger-width strips about the size of an adult's pinky. Bread adds wheat.",
+        "Never offer spoonfuls or thick globs of peanut butter; they're a choking hazard. Stir it into warm puree or spread it thin.",
+        "No honey before 12 months, even on toast or in puree. Sweeten with cooked fruit instead.",
+        "Choose a peanut butter made with just peanuts, with little or no added sugar or salt.",
+        "If your baby has severe eczema or an egg allergy, talk to your pediatrician before offering peanut. Follow your pediatrician's guidance and watch for any reaction."
+      ]
     }
   ]
 }

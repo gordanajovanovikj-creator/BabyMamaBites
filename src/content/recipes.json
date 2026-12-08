@@ -3748,6 +3748,38 @@
         "Choking hazards: always thin nut and seed butters; a thick spoonful is a choking risk.",
         "Peanut, sesame, soy and wheat are common allergens. Introduce each one on its own first before combining them in family meals."
       ]
+    },
+    {
+      "id": "pb-fruit-toast",
+      "title": "Mama's peanut butter and fruit toast",
+      "summary": "Ready in about 5 minutes: healthy fats and protein from peanut butter, with fiber and natural sweetness from fruit.",
+      "icon": "fork.knife",
+      "emoji": "🍞",
+      "tone": "accent",
+      "activeMinutes": 5,
+      "totalMinutes": 5,
+      "servings": 1,
+      "categories": ["breakfast", "busy-moms", "snack-smart", "one-hand"],
+      "tags": ["five-minute", "one-handed"],
+      "energy": "low",
+      "allergens": ["peanut", "wheat"],
+      "diets": ["vegetarian", "pescatarian", "halal", "kosher"],
+      "ingredients": [
+        "1 to 2 slices whole-grain or sourdough bread",
+        "1 to 2 tbsp smooth or crunchy peanut butter",
+        "1/2 medium apple or pear, thinly sliced, or 1 to 2 tsp fruit jam or jelly",
+        "Pinch of cinnamon or 1 tsp chia seeds (optional)"
+      ],
+      "steps": [
+        "Toast the bread until crisp and golden.",
+        "Spread the peanut butter evenly over the warm toast.",
+        "Layer thin apple or pear slices on top, or spread on a thin layer of jam. Sprinkle with cinnamon or chia seeds if you like."
+      ],
+      "tips": [
+        "Sharing with your baby? See Peanut butter apple puree: thinned peanut butter stirred into apple, or thin peanut butter bread fingers once your baby eats finger foods.",
+        "Crunchy peanut butter is for grown-ups. Babies and toddlers need smooth peanut butter, spread thin.",
+        "Choose a peanut butter made with just peanuts, or with little added sugar and salt."
+      ]
     }
   ]
 }

@@ -8958,5 +8958,84 @@
     "note": "1 tsp maple"
    }
   ]
+ },
+ "pb-fruit-toast": {
+  "title": "Mama's peanut butter and fruit toast",
+  "servings": 1,
+  "perServing": {
+   "kcal": 310,
+   "proteinG": 11.5,
+   "carbsG": 39.1,
+   "fiberG": 6.6,
+   "fatG": 13.7,
+   "sodiumMg": 334,
+   "ironMg": 1.8
+  },
+  "ingredients": [
+   {
+    "line": "1 to 2 slices whole-grain or sourdough bread",
+    "usda": "Bread, whole-wheat, commercially prepared",
+    "fdcId": 172688,
+    "grams": 48.0,
+    "note": "whole-wheat bread, midpoint 1.5 slices x 32 g"
+   },
+   {
+    "line": "1 to 2 tbsp smooth or crunchy peanut butter",
+    "usda": "Peanut Butter, smooth (Includes foods for USDA's Food Distribution Program)",
+    "fdcId": 174294,
+    "grams": 24.0,
+    "note": "smooth peanut butter, midpoint 1.5 tbsp (32 g/2 tbsp)"
+   },
+   {
+    "line": "1/2 medium apple or pear, thinly sliced, or 1 to 2 tsp fruit jam or jelly",
+    "usda": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+    "fdcId": 171688,
+    "grams": 91.0,
+    "note": "A used: 1/2 medium apple with skin (182 g)"
+   },
+   {
+    "line": "Pinch of cinnamon or 1 tsp chia seeds (optional)",
+    "usda": "Spices, cinnamon, ground",
+    "fdcId": 171320,
+    "grams": 0.3,
+    "note": "A used: pinch of cinnamon"
+   }
+  ]
+ },
+ "baby-pb-apple-puree": {
+  "title": "Peanut butter apple puree",
+  "servings": 2,
+  "perServing": {
+   "kcal": 31,
+   "proteinG": 0.6,
+   "carbsG": 5.6,
+   "fiberG": 0.6,
+   "fatG": 1.1,
+   "sodiumMg": 0,
+   "ironMg": 0.1
+  },
+  "ingredients": [
+   {
+    "line": "1/2 medium apple, peeled, cored and finely chopped",
+    "usda": "Apples, raw, without skin",
+    "fdcId": 171689,
+    "grams": 80.5,
+    "note": "1/2 medium apple without skin (161 g)"
+   },
+   {
+    "line": "1 to 2 tbsp water, breast milk or infant formula, as needed for blending",
+    "usda": null,
+    "fdcId": null,
+    "grams": 0.0,
+    "note": "A used: water counts as zero"
+   },
+   {
+    "line": "1/2 to 1 tsp smooth, unsweetened peanut butter (start small when introducing peanut)",
+    "usda": "Peanut butter, smooth style, without salt",
+    "fdcId": 172470,
+    "grams": 4.0,
+    "note": "unsalted smooth peanut butter, midpoint 3/4 tsp (32 g/2 tbsp)"
+   }
+  ]
  }
 }

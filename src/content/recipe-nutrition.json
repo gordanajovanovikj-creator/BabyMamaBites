@@ -1639,6 +1639,24 @@
       "fatG": 9.1,
       "sodiumMg": 61,
       "ironMg": 0.5
+    },
+    "pb-fruit-toast": {
+      "kcal": 310,
+      "proteinG": 11.5,
+      "carbsG": 39.1,
+      "fiberG": 6.6,
+      "fatG": 13.7,
+      "sodiumMg": 334,
+      "ironMg": 1.8
+    },
+    "baby-pb-apple-puree": {
+      "kcal": 31,
+      "proteinG": 0.6,
+      "carbsG": 5.6,
+      "fiberG": 0.6,
+      "fatG": 1.1,
+      "sodiumMg": 0,
+      "ironMg": 0.1
     }
   }
 }
