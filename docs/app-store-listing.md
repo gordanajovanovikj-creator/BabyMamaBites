@@ -79,7 +79,7 @@ GUIDES FOR YOU AND YOUR BABY
 • Support for your own recovery and wellbeing, with US helplines when you need them
 
 PRIVATE BY DESIGN
-No account needed. Your baby's name, birth date, food log and plans stay on your phone. Only questions you type in Ask (with your baby's age in months) are sent to write an answer, and the chat isn't saved.
+No sign-up needed. Your baby's name, birth date, food log and plans stay on your phone. Only questions you type in Ask (with your baby's age in months) are sent to write an answer, and the chat isn't saved.
 
 Content reviewed by a nutritionist and based on official US guidance from sources like the CDC, the American Academy of Pediatrics, the FDA and the USDA Dietary Guidelines.
 
